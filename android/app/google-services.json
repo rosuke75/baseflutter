@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "927731696349",
+    "project_id": "basedatos-11cb0",
+    "storage_bucket": "basedatos-11cb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927731696349:android:2a711af3f3961901de9134",
+        "android_client_info": {
+          "package_name": "com.example.basedatos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-ZS_VhOHexQAfZeiJa8C83MlENRIRKYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
